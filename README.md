@@ -6,6 +6,15 @@ Automated tooth pathology detection and segmentation using intraoral photographs
 
 ---
 
+## Authors
+
+- Saifallah Mohamed Sayed
+- Ahmed Hesham Emara
+- Ali Mahmoud Sobhy
+- Mustafa Elkaranshawy
+
+---
+
 ## Overview
 
 This project addresses the AlphaDent competition, which requires detecting and segmenting dental pathologies from intraoral photographs. The proposed pipeline combines instance segmentation with hierarchical classification:
