@@ -2,8 +2,6 @@
 
 Automated tooth pathology detection and segmentation using intraoral photographs.
 
-**Competition / Dataset:** [AlphaDent – Teeth Marking](https://www.kaggle.com/competitions/alpha-dent)
-
 ---
 
 ## Authors
