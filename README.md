@@ -4,15 +4,6 @@ Automated tooth pathology detection and segmentation using intraoral photographs
 
 ---
 
-## Authors
-
-- Saifallah Mohamed Sayed
-- Ahmed Hesham Emara
-- Ali Mahmoud Sobhy
-- Mustafa Elkaranshawy
-
----
-
 ## Overview
 
 This project addresses the AlphaDent competition, which requires detecting and segmenting dental pathologies from intraoral photographs. The proposed pipeline combines instance segmentation with hierarchical classification:
@@ -113,3 +104,12 @@ The team achieved second place on the competition leaderboard.
 
 - Sosnin, Evgeniy I., et al. [“AlphaDent: A dataset for automated tooth pathology detection”](https://www.kaggle.com/competitions/alpha-dent), 2025.
 - [Segment Any Tooth](https://www.sciencedirect.com/science/article/pii/S1991790225000030).
+
+---
+
+## Authors
+
+- Saifallah Mohamed Sayed
+- Ahmed Hesham Emara
+- Ali Mahmoud Sobhy
+- Mustafa Elkaranshawy
